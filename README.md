@@ -23,5 +23,7 @@ pip install -r requirements.txt
 streamlit run app.py
 
 ## Author
-Abhay Verma
-MBA Pharmaceutical Managementpredict drug toxicity using ML.
+Manisha Singh  
+MBA in Data Science & Generative AI | M.Sc. Biotechnology  
+Project: Predict drug toxicity using ML.
+
